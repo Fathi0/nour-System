@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nour For Computer</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Exo+2:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div class="w-75 mx-auto text-white bg-dark rounded text-capitalize p-3">
+        <h1 class="text-center text-danger fw-bold">nour for computer</h1>
+        <div>
+            <label for="productNameInput">Product name</label>
+            <input oninput="validationName()" type="text" id="productNameInput" class="form-control ">
+            <p id="alertName" class="alert d-none alert-danger">plese input product name have 2 to 20 letters</p>
+        </div>
+        <div>
+            <label for="productPriceInput">Product price</label>
+            <input oninput="validationPrice()" type="number" id="productPriceInput" class="form-control">
+            <p id="alertPrice" class="alert d-none alert-danger">plese input product price</p>
+        </div>
+
+        <div>
+            <label for="productCategoryInput">Product category</label>
+
+            <input oninput="validationCategory()" type="text" id="productCategoryInput" class="form-control">
+            <p id="alertCategory" class="alert d-none alert-danger">plese input product Category 3 letters to 18</p>
+        </div>
+        <div>
+            <label for="productDescrptionInput">Product descption</label>
+            <textarea oninput="validationDescrption()" id="productDescrptionInput" class="form-control"></textarea>
+            <p id="alertDescrption" class="alert d-none alert-danger">plese input product descrption 3 letters to 50</p>
+        </div>
+        <button onclick="addProduct();  " class="btn btn-primary mt-3 w-100 " id="addBtn">add product</button>
+        <button id="updateBtn" onclick="updateProduct()" class="btn d-none  btn-warning mt-3 w-100">update
+            product</button>
+        <input id="searchNameInput" oninput="saerchNameProduct()" type="text" class="form-control my-3 w-75 mx-auto"
+            placeholder="search by name product......">
+
+        <table class="table  my-3 table-dark table-striped  text-center">
+            <thead>
+                <tr>
+                    <th>name</th>
+                    <th>price</th>
+                    <th>category</th>
+                    <th>descrption</th>
+                    <th>action</th>
+                </tr>
+            </thead>
+            <tbody id="tableBody">
+
+            </tbody>
+        </table>
+    </div>
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>
